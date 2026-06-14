@@ -1,0 +1,45 @@
+[
+  {
+    "id": 1,
+    "name": "Basic Plan",
+    "price": "19.99/month",
+    "description": "Perfect for beginners starting their fitness journey.",
+    "features": [
+      "Gym access",
+      "Locker facility",
+      "Cardio equipment",
+      "Free Wi-Fi",
+      "Fitness assessment"
+    ]
+  },
+  {
+    "id": 2,
+    "name": "Standard Plan",
+    "popular": true,
+    "price": "39.99/month",
+    "description": "Ideal for regular gym-goers who want more benefits.",
+    "features": [
+      "24/7 gym access",
+      "Locker facility",
+      "Cardio & strength equipment",
+      "Group fitness classes",
+      "Personalized workout plan",
+      "Body composition analysis"
+    ]
+  },
+  {
+    "id": 3,
+    "name": "Premium Plan",
+    "price": "59.99/month",
+    "description": "Best for serious fitness enthusiasts.",
+    "features": [
+      "24/7 gym access",
+      "Unlimited group classes",
+      "Personal trainer sessions",
+      "Nutrition consultation",
+      "Steam & sauna access",
+      "Recovery zone access",
+      "Monthly performance report"
+    ]
+  }
+]
